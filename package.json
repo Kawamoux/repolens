@@ -1,0 +1,29 @@
+{
+  "name": "repolens",
+  "version": "0.1.0",
+  "description": "Interactive repository intelligence map for architecture, risk and dependency review.",
+  "type": "module",
+  "bin": {
+    "repolens": "./src/cli/index.js"
+  },
+  "scripts": {
+    "scan": "node ./src/cli/index.js scan . --out ./repolens-report.json --html ./repolens-report.html",
+    "demo": "node ./src/cli/index.js scan ./examples/demo-repo --out ./examples/demo-report.json --html ./examples/demo-report.html",
+    "serve": "node ./src/server/index.js",
+    "test": "node ./src/core/analyzer.test.js",
+    "check": "node --check ./src/cli/index.js && node --check ./src/core/analyzer.js && node --check ./src/server/index.js && node --check ./web/app.js"
+  },
+  "keywords": [
+    "repository",
+    "architecture",
+    "dependency-graph",
+    "static-analysis",
+    "code-review",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

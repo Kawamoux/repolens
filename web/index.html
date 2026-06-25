@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RepoLens</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">RL</span>
+          <div>
+            <h1>RepoLens</h1>
+            <p id="repo-subtitle">Repository intelligence map</p>
+          </div>
+        </div>
+        <form id="scan-form" class="scan-form">
+          <label class="path-label" for="path-input">Path</label>
+          <input id="path-input" name="path" value="." autocomplete="off">
+          <button id="scan-button" type="submit">Scan</button>
+        </form>
+        <div class="actions">
+          <label class="file-button">
+            Import JSON
+            <input id="import-input" type="file" accept="application/json,.json">
+          </label>
+          <button id="download-json" type="button">Export JSON</button>
+          <button id="download-html" type="button">Export HTML</button>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <aside class="sidebar">
+          <div id="summary-grid" class="summary-grid"></div>
+          <div class="tabs" role="tablist" aria-label="Views">
+            <button class="tab is-active" type="button" data-view="overview">Overview</button>
+            <button class="tab" type="button" data-view="graph">Graph</button>
+            <button class="tab" type="button" data-view="hotspots">Hotspots</button>
+            <button class="tab" type="button" data-view="files">Files</button>
+          </div>
+          <div class="filter-box">
+            <label for="filter-input">Filter</label>
+            <input id="filter-input" placeholder="file, language, symbol">
+          </div>
+          <div id="selection-panel" class="selection-panel"></div>
+        </aside>
+
+        <section class="main-panel">
+          <div id="status-line" class="status-line">Loading RepoLens...</div>
+          <section id="overview-view" class="view is-active"></section>
+          <section id="graph-view" class="view"></section>
+          <section id="hotspots-view" class="view"></section>
+          <section id="files-view" class="view"></section>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

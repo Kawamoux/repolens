@@ -1,0 +1,9 @@
+{
+  "name": "repolens-demo-service",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "pino": "^9.0.0"
+  }
+}

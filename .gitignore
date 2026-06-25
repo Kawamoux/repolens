@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+repolens-report.json
+repolens-report.html
+examples/*-report.json
+examples/*-report.html
+coverage/
+dist/
+.cache/
